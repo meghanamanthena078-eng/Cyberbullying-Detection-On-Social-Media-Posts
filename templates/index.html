@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Cyberbullying Detection</title>
+
+<style>
+
+body{
+font-family: Arial;
+background: linear-gradient(to right,#667eea,#764ba2);
+text-align:center;
+color:white;
+margin:0;
+padding:0;
+}
+
+.container{
+background:white;
+color:black;
+width:450px;
+margin:120px auto;
+padding:30px;
+border-radius:10px;
+box-shadow:0px 0px 10px gray;
+}
+
+textarea{
+width:90%;
+height:80px;
+padding:10px;
+}
+
+button{
+padding:10px 20px;
+background:#667eea;
+color:white;
+border:none;
+border-radius:5px;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background:#5a67d8;
+}
+
+.result{
+margin-top:20px;
+font-size:18px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Cyberbullying Detection</h1>
+
+<p>Enter a social media post to check if it contains cyberbullying.</p>
+
+<form method="post">
+
+<textarea name="text" placeholder="Type your message here"></textarea>
+
+<br><br>
+
+<button type="submit">Check Post</button>
+
+</form>
+
+<div class="result">
+
+<h2>{{ result }}</h2>
+
+<p>Severity: {{ severity }}</p>
+
+<p>Confidence: {{ confidence }}%</p>
+
+</div>
+
+</div>
+
+</body>
+
+</html>
